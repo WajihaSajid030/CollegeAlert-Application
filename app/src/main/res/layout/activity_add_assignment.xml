@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/light_bg">
+
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView android:id="@+id/tvHeading" android:text="Add Assignment" android:textSize="22sp" android:textStyle="bold"
+        android:textColor="@color/text_dark" android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etTitle" android:hint="Assignment Title" android:inputType="textCapSentences"
+        android:maxLength="100" android:padding="14dp"
+        android:background="@color/card_white" android:layout_marginBottom="12dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <EditText android:id="@+id/etSubject" android:hint="Subject" android:inputType="textCapWords"
+        android:maxLength="50" android:padding="14dp"
+        android:background="@color/card_white" android:layout_marginBottom="20dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/btnPickDate" android:text="📅 Pick Due Date" android:backgroundTint="@color/primary_blue"
+        android:textColor="#FFFFFF" android:padding="14dp" android:layout_marginBottom="8dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+    <TextView android:id="@+id/tvSelectedDate" android:text="No date selected" android:textColor="@color/text_grey"
+        android:layout_marginBottom="20dp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content" />
+
+    <Button android:id="@+id/btnSave" android:text="Save Assignment" android:backgroundTint="@color/primary_blue"
+        android:textColor="#FFFFFF" android:padding="14dp"
+        android:layout_width="match_parent" android:layout_height="wrap_content" />
+
+</LinearLayout>
+</ScrollView>
