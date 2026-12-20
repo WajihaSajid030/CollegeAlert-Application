@@ -17,3 +17,4 @@ CollegeAlert is an Android app for students to manage campus events, timetable, 
 ## Team
 - Wajiha Sajid
 - Arwah Aqeel
+- Syed Dawar Ali Shah
